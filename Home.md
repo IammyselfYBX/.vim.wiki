@@ -1,8 +1,8 @@
 # 安装
 ```
 export HTTPS_PROXY="socks5://192.168.1.4:7890";
-    export HTTP_PROXY="socks5://192.168.1.4:7890";
-    export ALL_PROXY="sock5://192.168.1.4:7890}";
+export HTTP_PROXY="socks5://192.168.1.4:7890";
+export ALL_PROXY="sock5://192.168.1.4:7890}";
 git clone git@github.com:IammyselfYBX/.vim.git
 ```
 ## 配置
